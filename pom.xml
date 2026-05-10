@@ -9,9 +9,9 @@
 		<relativePath/> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.bernardoduarte</groupId>
-	<artifactId>chain-of-responsability</artifactId>
+	<artifactId>flyweight</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
-	<name>Chain of Responsability</name>
+	<name>Flyweight</name>
 	<description/>
 	<url/>
 	<licenses>
